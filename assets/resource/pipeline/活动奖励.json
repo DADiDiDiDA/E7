@@ -3,17 +3,17 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1793578329675,
+            "lastSyncTime": 1797031342021,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\E7\\assets\\resource\\pipeline\\活动奖励.json",
             "savedViewport": {
-                "x": -216,
-                "y": -997,
-                "zoom": 0.7
+                "x": -4591,
+                "y": -246,
+                "zoom": 0.4
             },
             "filename": "活动奖励",
-            "version": "v2.1.0"
+            "version": "v2.1.1"
         }
     },
     "$__mpe_external_返回主界面开始_活动奖励": {
@@ -95,8 +95,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 12163,
-                "y": 2030
+                "x": 12106,
+                "y": 2135
             }
         }
     },
@@ -216,6 +216,31 @@
             "position": {
                 "x": 9557,
                 "y": 1001
+            }
+        }
+    },
+    "剩余天数不足任务结束": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    407,
+                    631,
+                    473,
+                    63
+                ],
+                "expected": [
+                    "只可购买活动货币"
+                ]
+            }
+        },
+        "next": [
+            "活动4执行结束-活动4"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 13560,
+                "y": 1082
             }
         }
     },
@@ -361,8 +386,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 13062,
-                "y": 1122
+                "x": 13073,
+                "y": 1212
             }
         }
     },
@@ -1439,9 +1464,10 @@
         "action": {
             "type": "Click"
         },
-        "post_delay": 2000,
+        "post_delay": 100,
         "next": [
             "是不是位于任务界面了-xx之路-活动4",
+            "剩余天数不足任务结束",
             "[JumpBack]进入活动奖励界面-xx之路-活动4_第二次"
         ],
         "$__mpe_code": {
@@ -1470,11 +1496,11 @@
         "action": {
             "type": "Click"
         },
-        "post_delay": 2000,
+        "post_delay": 100,
         "$__mpe_code": {
             "position": {
-                "x": 13440,
-                "y": 1079
+                "x": 13487,
+                "y": 1324
             }
         }
     },
