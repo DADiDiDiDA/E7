@@ -1,16 +1,18 @@
 {
     "interface_version": 2,
     "name": "MAA-E7",
-    "description": "《第七史诗》自动化脚本 - 每日任务 + 圣域照料",
+    "description": "《第七史诗》自动化脚本：基于 MaaFramework，覆盖日常任务、圣域照料与讨伐刷体力",
     "contact": "",
     "license": "MIT",
-    "welcome": "欢迎使用第七史诗自动化助手",
+    "welcome": "欢迎使用《第七史诗》自动化脚本！默认已勾选全部日常任务；首次使用请在选项中确认「启动模式」，并确保已登录到游戏主界面（刷体力只刷地狱级难度）。",
     "version": "1.7.4",
     "controller": [
         {
             "name": "安卓端",
             "type": "Adb",
-            "display_short_side": 720
+            "display_short_side": 720,
+            "label": "安卓端（ADB）",
+            "description": "通过 ADB 连接安卓模拟器或真机，推荐 MuMu 模拟器（分辨率 1920 × 1080）"
         }
     ],
     "resource": [
@@ -26,7 +28,7 @@
             "name": "🎮 进入游戏",
             "entry": "启动游戏",
             "default_check": true,
-            "description": "启动并进入游戏",
+            "description": "启动并进入游戏主界面，可在选项中跳过启动",
             "option": [
                 "启动模式"
             ],
@@ -37,7 +39,7 @@
             "name": "🌿 圣域精灵之森照料",
             "entry": "圣域入口检测-圣域",
             "default_check": true,
-            "description": "进入圣域照料精灵之森（点击企鹅/泉水/植物/照料）",
+            "description": "进入圣域照料精灵之森（依次点击企鹅、泉水、植物并照料）",
             "label": "🌿 圣域精灵之森照料",
             "doc": "自动完成「🌿 圣域精灵之森照料」。"
         },
@@ -45,7 +47,7 @@
             "name": "📧 邮件奖励领取",
             "entry": "开始领取邮件奖励",
             "default_check": true,
-            "description": "领取邮箱内所有奖励",
+            "description": "一键领取邮箱内的全部奖励",
             "label": "📧 邮件奖励领取",
             "doc": "自动完成「📧 邮件奖励领取」。"
         },
@@ -53,7 +55,7 @@
             "name": "🛒 商店购买每日物品",
             "entry": "进入商店界面",
             "default_check": true,
-            "description": "只买每日免费礼包",
+            "description": "只购买商店中的每日免费礼包",
             "label": "🛒 商店购买每日物品",
             "doc": "自动完成「🛒 商店购买每日物品」。"
         },
@@ -61,7 +63,7 @@
             "name": "⚔️ 刷体力",
             "entry": "进入战斗界面",
             "default_check": true,
-            "description": "可自定义选择要刷取的讨伐副本；只刷地狱级难度！！！！",
+            "description": "按选项刷取指定的讨伐副本，只刷地狱级难度",
             "option": [
                 "讨伐关卡选择"
             ],
@@ -72,7 +74,7 @@
             "name": "🏟️ 竞技场10次",
             "entry": "进入竞技场选择",
             "default_check": true,
-            "description": "只刷人机竞技场，快速战斗次数和挑战次数不足时会退出",
+            "description": "只刷人机竞技场；快速战斗或挑战次数不足时自动退出",
             "label": "🏟️ 竞技场10次",
             "doc": "自动完成「🏟️ 竞技场10次」。"
         },
@@ -80,7 +82,7 @@
             "name": "⚔️ 骑士团签到并请求资源",
             "entry": "点击主界面菜单选择",
             "default_check": true,
-            "description": "只会请求经验精灵，不会赠送资源欧",
+            "description": "完成骑士团签到并请求经验精灵，不赠送资源",
             "label": "⚔️ 骑士团签到并请求资源",
             "doc": "自动完成「⚔️ 骑士团签到并请求资源」。"
         },
@@ -88,7 +90,7 @@
             "name": "🎁 领取活跃度奖励",
             "entry": "进入选择菜单前等待",
             "default_check": true,
-            "description": "只会领取活跃度100时的奖励，未到100不会领取",
+            "description": "只领取活跃度达到 100 时的奖励",
             "label": "🎁 领取活跃度奖励",
             "doc": "自动完成「🎁 领取活跃度奖励」。"
         },
@@ -96,7 +98,7 @@
             "name": "🎪 活动奖励处理",
             "entry": "活动奖励开始",
             "default_check": true,
-            "description": "自动检测并领取活动界面中的可领取奖励（周年每日20抽、xx日记、免费召唤使用、xx之路日常领取等，每项可单独开关）",
+            "description": "自动检测并领取活动界面的可领取奖励，各项活动可单独开关",
             "option": [
                 "活动1-周年每日20抽",
                 "活动2-xx日记",
@@ -110,7 +112,7 @@
             "name": "⏹️ 退出游戏",
             "entry": "退出游戏",
             "default_check": true,
-            "description": "其实没必要，直接使用设置里的\"任务完成后退出\"即可",
+            "description": "退出游戏；也可改用启动器设置里的「任务完成后退出」",
             "label": "⏹️ 退出游戏",
             "doc": "自动完成「⏹️ 退出游戏」。"
         }
@@ -119,13 +121,13 @@
         "讨伐关卡选择": {
             "type": "select",
             "label": "讨伐关卡选择",
-            "description": "选择要自动刷取的讨伐副本",
+            "description": "选择「刷体力」要刷取的讨伐副本，默认双足飞龙",
             "default_case": "双足飞龙",
             "cases": [
                 {
                     "name": "双足飞龙",
                     "label": "双足飞龙",
-                    "description": "暴击/命中/速度",
+                    "description": "掉落：暴击 / 命中 / 速度",
                     "pipeline_override": {
                         "开始讨伐关卡选择": {
                             "next": [
@@ -137,7 +139,7 @@
                 {
                     "name": "魔像",
                     "label": "魔像",
-                    "description": "攻击/生命/防御/守护",
+                    "description": "掉落：攻击 / 生命 / 防御 / 守护",
                     "pipeline_override": {
                         "开始讨伐关卡选择": {
                             "next": [
@@ -149,7 +151,7 @@
                 {
                     "name": "报丧妖",
                     "label": "报丧妖",
-                    "description": "抵抗/吸血/爆伤/反击",
+                    "description": "掉落：抵抗 / 吸血 / 爆伤 / 反击",
                     "pipeline_override": {
                         "开始讨伐关卡选择": {
                             "next": [
@@ -161,7 +163,7 @@
                 {
                     "name": "阿吉玛纳克",
                     "label": "阿吉玛纳克",
-                    "description": "夹攻/免疫/愤怒",
+                    "description": "掉落：夹攻 / 免疫 / 愤怒",
                     "pipeline_override": {
                         "开始讨伐关卡选择": {
                             "next": [
@@ -173,7 +175,7 @@
                 {
                     "name": "卡戴斯",
                     "label": "卡戴斯",
-                    "description": "憎恨/伤口/穿透/激流",
+                    "description": "掉落：憎恨 / 伤口 / 穿透 / 激流",
                     "pipeline_override": {
                         "开始讨伐关卡选择": {
                             "next": [
@@ -187,7 +189,7 @@
         "启动模式": {
             "type": "select",
             "label": "启动模式",
-            "description": "选择进入游戏的方式",
+            "description": "选择「进入游戏」任务的启动方式，默认正常启动",
             "default_case": "开始启动游戏",
             "cases": [
                 {
@@ -205,7 +207,7 @@
                 {
                     "name": "不启动游戏",
                     "label": "📋跳过启动",
-                    "description": "不启动游戏，直接开始任务（适用于模拟器启动游戏）",
+                    "description": "不启动游戏直接执行任务（适用于已用模拟器启动游戏）",
                     "pipeline_override": {
                         "启动游戏": {
                             "next": [
@@ -219,13 +221,13 @@
         "活动1-周年每日20抽": {
             "type": "select",
             "label": "周年领取每日20抽",
-            "description": "选择是否执行活动1：周年领取每日20抽。",
+            "description": "是否执行「周年领取每日 20 抽」，默认开启",
             "default_case": "开启",
             "cases": [
                 {
                     "name": "开启",
                     "label": "开启",
-                    "description": "执行活动1：周年领取每日20抽",
+                    "description": "领取周年每日 20 抽",
                     "pipeline_override": {
                         "是否开启活动1-周年领取每日20抽": {
                             "next": [
@@ -237,7 +239,7 @@
                 {
                     "name": "关闭",
                     "label": "关闭",
-                    "description": "跳过活动",
+                    "description": "跳过该活动",
                     "pipeline_override": {
                         "是否开启活动1-周年领取每日20抽": {
                             "next": [
@@ -251,13 +253,13 @@
         "活动2-xx日记": {
             "type": "select",
             "label": "活动：xx日记",
-            "description": "是否执行活动2：xx日记",
+            "description": "是否执行「xx 日记」活动，默认开启",
             "default_case": "开启",
             "cases": [
                 {
                     "name": "开启",
                     "label": "开启",
-                    "description": "执行活动：xx日记",
+                    "description": "完成 xx 日记活动",
                     "pipeline_override": {
                         "是否开启活动2-xx日记": {
                             "next": [
@@ -269,7 +271,7 @@
                 {
                     "name": "关闭",
                     "label": "关闭",
-                    "description": "跳过活动：xx日记",
+                    "description": "跳过该活动",
                     "pipeline_override": {
                         "是否开启活动2-xx日记": {
                             "next": [
@@ -283,13 +285,13 @@
         "活动3-免费召唤使用": {
             "type": "select",
             "label": "免费召唤使用",
-            "description": "是否执行：免费召唤使用",
+            "description": "是否使用每日免费召唤，默认开启",
             "default_case": "开启",
             "cases": [
                 {
                     "name": "开启",
                     "label": "开启",
-                    "description": "执行免费召唤使用",
+                    "description": "使用每日免费召唤",
                     "pipeline_override": {
                         "是否开启活动3-免费召唤使用": {
                             "next": [
@@ -301,7 +303,7 @@
                 {
                     "name": "关闭",
                     "label": "关闭",
-                    "description": "跳过免费召唤使用",
+                    "description": "跳过该活动",
                     "pipeline_override": {
                         "是否开启活动3-免费召唤使用": {
                             "next": [
@@ -315,13 +317,13 @@
         "活动4-xx之路日常领取": {
             "type": "select",
             "label": "xx之路日常领取",
-            "description": "是否执行活动4：xx之路日常领取（进入活动→任务→领取每日任务奖励）",
+            "description": "是否领取「xx 之路」日常任务奖励（进入活动 → 任务 → 领取），默认开启",
             "default_case": "开启",
             "cases": [
                 {
                     "name": "开启",
                     "label": "开启",
-                    "description": "执行活动4：xx之路日常领取",
+                    "description": "领取 xx 之路日常奖励",
                     "pipeline_override": {
                         "是否开启活动4-xx之路日常领取": {
                             "next": [
@@ -333,7 +335,7 @@
                 {
                     "name": "关闭",
                     "label": "关闭",
-                    "description": "跳过活动：xx之路日常领取",
+                    "description": "跳过该活动",
                     "pipeline_override": {
                         "是否开启活动4-xx之路日常领取": {
                             "next": [
