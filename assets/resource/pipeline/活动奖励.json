@@ -3,14 +3,14 @@
         "$__mpe_code": {
             "prefix": "",
             "coordinateMode": "absolute-v1",
-            "lastSyncTime": 1797031342021,
+            "lastSyncTime": 1798675725320,
             "isModifiedExternally": false,
             "isDeleted": false,
             "filePath": "D:\\Automate\\Git-Maawork\\E7\\assets\\resource\\pipeline\\活动奖励.json",
             "savedViewport": {
-                "x": -4591,
-                "y": -246,
-                "zoom": 0.4
+                "x": -5088,
+                "y": -723,
+                "zoom": 0.66
             },
             "filename": "活动奖励",
             "version": "v2.1.1"
@@ -66,8 +66,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 1208,
-                "y": 1973
+                "x": 1234,
+                "y": 2061
             }
         }
     },
@@ -419,8 +419,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 9138,
-                "y": 1092
+                "x": 9124,
+                "y": 931
             }
         }
     },
@@ -460,8 +460,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 8332,
-                "y": 1516
+                "x": 8299,
+                "y": 1375
             }
         }
     },
@@ -907,8 +907,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 8717,
-                "y": 1248
+                "x": 8767,
+                "y": 1187
             }
         }
     },
@@ -936,7 +936,8 @@
             }
         },
         "next": [
-            "进入活动界面-活动处理-活动2"
+            "有待领取奖励-活动处理-活动2",
+            "已位于活动界面-活动2"
         ],
         "$__mpe_code": {
             "position": {
@@ -1177,8 +1178,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 8712,
-                "y": 1478
+                "x": 8723,
+                "y": 1519
             }
         }
     },
@@ -1406,8 +1407,8 @@
         ],
         "$__mpe_code": {
             "position": {
-                "x": 8713,
-                "y": 881
+                "x": 8711,
+                "y": 849
             }
         }
     },
@@ -1441,8 +1442,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 9071,
-                "y": 771
+                "x": 9119,
+                "y": 591
             }
         }
     },
@@ -1534,8 +1535,8 @@
         "post_delay": 2000,
         "$__mpe_code": {
             "position": {
-                "x": 1252,
-                "y": 1691
+                "x": 1266,
+                "y": 1722
             }
         }
     },
@@ -1652,14 +1653,29 @@
             }
         }
     },
-    "进入活动界面-活动处理-活动2": {
+    "已位于活动界面-活动2": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    6,
+                    3,
+                    140,
+                    60
+                ],
+                "expected": [
+                    "活动"
+                ]
+            }
+        },
         "next": [
-            "有待领取奖励-活动处理-活动2"
+            "有没有待领取的日记奖励-活动处理-活动2",
+            "未找到符合的活动-活动处理-活动2"
         ],
         "$__mpe_code": {
             "position": {
-                "x": 4819,
-                "y": 1234
+                "x": 5104,
+                "y": 861
             }
         }
     }
